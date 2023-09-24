@@ -1,7 +1,6 @@
-# Modul 1
-# Introduction Google Colab, Data Exploration dan Data Preparation
+# 1. Introduction Google Colab, Data Exploration dan Data Preparation
 
-## Tujuan : 
+## Tujuan 
 - Mahasiswa dapat  memahami fungsi dari Google Colab
 - Mahasiswa dapat menggunakan Google Colab
 - Mahasiswa dapat memahami dan menghasilkan Data Exploration dan Data Preparation
@@ -12,11 +11,11 @@
 3. [Data Exploration](#data-exploration)
 4. [Data Preparation](#data-preparation)
 
-## Dasar Teori :
+## 1.1 Dasar Teori
 
 Google Colaboratory (https://colab.research.google.com/) merupakan perangkat komputasi awan (cloud computing) yang dibuat oleh Google dengan tujuan untuk memudahkan kegiatan pembelajaran dan pengolahan data dengan mudah menggunakan antarmuka berbasis Jupyter Notebook atau iPython (interactive Python). Google Colab menyediakan sebuah platform komputasi gratis berupa komputer virtual untuk setiap penggunanya yang dilengkapi dengan kemampuan pengolahan data yang memadai. Dengan memanfaatkan Google Colab, pengguna tidak perlu melakukan instalasi atau pengaturan yang rumit untuk keperluan pengolahan data dengan menggunakan Python.
 
-## Intro to Python & Colab
+## 1.2 Intro to Python & Colab
 **1. Cara menggunakan Google Colab**
 Kamu dapat menggunakan Google Colab dengan gratis dengan syarat kamu memiliki akun google ada 2 cara menggunakan Google colab : 
 
@@ -43,7 +42,7 @@ Untuk menambahkan code cell dapat dilakukan dengan cara mengklik tombol Code yan
 
 
 
-## Data Exploration
+## 1.3 Data Exploration
 Contoh data : 
 https://drive.google.com/file/d/18Htoqg91o6Ej95tVK1K0wWCPOClulf4K/view?usp=sharing 
 Import Data
@@ -97,7 +96,7 @@ a. Scatterplot
 b. Pair relationship
 
 
-## Data Preparation
+## 1.4 Data Preparation
 **1. Cara menghapus baris yang memiliki nilai hilang**
 
 Menghapus baris yang memiliki nilai yang hilang di beberapa kolom atau baris yang benar-benar kosong
