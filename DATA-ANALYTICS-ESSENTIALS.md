@@ -12,7 +12,18 @@
 4. [Data Preparation](#data-preparation)
 
 ## 1.1 Dasar Teori
+Python merupakan salah satu bahasa pemrograman dengan kode yang jelas, lengkap, dan mudah untuk dipahami. Python menjadi bahasa pemrograman yang digunakan dalam pembuatan aplikasi berbasis kecerdasan buatan (artificial intelligence). Python dikembangkan pada 1991 oleh Guido van Rossum (programmer Belanda) di CWI, Amsterdam. Nama python berasal dari nama acara televisi kesayangan Guido yaitu Monty Python's Flying Circus.
 
+Kenapa python? Python terampil dalam menyelesaikan permasalahan big data, data mining, deep learning, data science, hingga machine learning. Secara umum python memiliki bentuk pemrograman berorientasi objek, pemrograman imperatif, dan pemrograman fungsional.
+Python memiliki fitur dan kelebihan sebagai berikut:
+Memiliki berbagai kepustakaan/modul
+Berorientasi prosedural dan objek sekaligus (multiparadigma)
+Memiliki sistem pengelolaan memori otomatis
+Bersifat modular sehingga mudah untuk dikembangkan dalam membuat modul baru
+
+Code editor yang dapat digunakan untuk pengembangan Python diantaranya adalah Google Collab (Colaboratory), Visual Studio Code (VS Code), IDLE (Python's Integrated Development and Learning Environment), PyCharm (Development Environment (IDE) yang kuat yang dikembangkan oleh JetBrains), Jupyter Notebook, dll.
+
+Kenapa Google Colaboratory?
 Google Colaboratory (https://colab.research.google.com/) merupakan perangkat komputasi awan (cloud computing) yang dibuat oleh Google dengan tujuan untuk memudahkan kegiatan pembelajaran dan pengolahan data dengan mudah menggunakan antarmuka berbasis Jupyter Notebook atau iPython (interactive Python). Google Colab menyediakan sebuah platform komputasi gratis berupa komputer virtual untuk setiap penggunanya yang dilengkapi dengan kemampuan pengolahan data yang memadai. Dengan memanfaatkan Google Colab, pengguna tidak perlu melakukan instalasi atau pengaturan yang rumit untuk keperluan pengolahan data dengan menggunakan Python.
 
 ## 1.2 Intro to Python & Colab
