@@ -16,10 +16,10 @@ Python merupakan salah satu bahasa pemrograman dengan kode yang jelas, lengkap, 
 
 Kenapa python? Python terampil dalam menyelesaikan permasalahan big data, data mining, deep learning, data science, hingga machine learning. Secara umum python memiliki bentuk pemrograman berorientasi objek, pemrograman imperatif, dan pemrograman fungsional.
 Python memiliki fitur dan kelebihan sebagai berikut:
-Memiliki berbagai kepustakaan/modul
-Berorientasi prosedural dan objek sekaligus (multiparadigma)
-Memiliki sistem pengelolaan memori otomatis
-Bersifat modular sehingga mudah untuk dikembangkan dalam membuat modul baru
+1. Memiliki berbagai kepustakaan/modul
+2. Berorientasi prosedural dan objek sekaligus (multiparadigma)
+3. Memiliki sistem pengelolaan memori otomatis
+4. Bersifat modular sehingga mudah untuk dikembangkan dalam membuat modul baru
 
 Code editor yang dapat digunakan untuk pengembangan Python diantaranya adalah Google Collab (Colaboratory), Visual Studio Code (VS Code), IDLE (Python's Integrated Development and Learning Environment), PyCharm (Development Environment (IDE) yang kuat yang dikembangkan oleh JetBrains), Jupyter Notebook, dll.
 
