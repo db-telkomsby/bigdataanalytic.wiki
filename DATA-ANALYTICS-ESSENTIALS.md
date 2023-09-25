@@ -7,8 +7,11 @@
 
 ## Table of Contents
 1.1 [Dasar Teori](#dasar-teori)
+
 1.2 [Intro to Python & Colab](#intro-to-python--colab)
+
 1.3 [Data Exploration](#data-exploration)
+
 1.4 [Data Preparation](#data-preparation)
 
 ## 1.1 Dasar Teori :
