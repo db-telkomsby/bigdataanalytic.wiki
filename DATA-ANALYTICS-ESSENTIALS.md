@@ -1,4 +1,4 @@
-# 1 Introduction Google Colab, Data Exploration dan Data Preparation
+#1 Introduction Google Colab, Data Exploration dan Data Preparation
 
 ## Tujuan : 
 - Mahasiswa dapat  memahami fungsi dari Google Colab
@@ -6,15 +6,12 @@
 - Mahasiswa dapat memahami dan menghasilkan Data Exploration dan Data Preparation
 
 ## Table of Contents
-1.1 Dasar Teori
+1. [Dasar Teori](#dasar-teori)
+2. [Intro to Python & Colab](#intro-to-python--colab)
+3. [Data Exploration](#data-exploration)
+4. [Data Preparation](#data-preparation)
 
-1.2 Intro to Python & Colab
-
-1.3 Data Exploration
-
-1.4 Data Preparation
-
-## 1.1 Dasar Teori :
+## Dasar Teori :
 Python merupakan salah satu bahasa pemrograman dengan kode yang jelas, lengkap, dan mudah untuk dipahami. Python menjadi bahasa pemrograman yang digunakan dalam pembuatan aplikasi berbasis kecerdasan buatan (artificial intelligence). Python dikembangkan pada 1991 oleh Guido van Rossum (programmer Belanda) di CWI, Amsterdam. Nama python berasal dari nama acara televisi kesayangan Guido yaitu Monty Python's Flying Circus.
 
 Kenapa python? Python terampil dalam menyelesaikan permasalahan big data, data mining, deep learning, data science, hingga machine learning. Secara umum python memiliki bentuk pemrograman berorientasi objek, pemrograman imperatif, dan pemrograman fungsional.
@@ -30,7 +27,7 @@ Code editor yang dapat digunakan untuk pengembangan Python diantaranya adalah Go
 Kenapa Google Colaboratory?
 Google Colaboratory (https://colab.research.google.com/) merupakan perangkat komputasi awan (cloud computing) yang dibuat oleh Google dengan tujuan untuk memudahkan kegiatan pembelajaran dan pengolahan data dengan mudah menggunakan antarmuka berbasis Jupyter Notebook atau iPython (interactive Python). Google Colab menyediakan sebuah platform komputasi gratis berupa komputer virtual untuk setiap penggunanya yang dilengkapi dengan kemampuan pengolahan data yang memadai. Dengan memanfaatkan Google Colab, pengguna tidak perlu melakukan instalasi atau pengaturan yang rumit untuk keperluan pengolahan data dengan menggunakan Python.
 
-## 1.2 Intro to Python & Colab
+## Intro to Python & Colab
 
 **1. Cara menggunakan Google Colab**
 
@@ -62,12 +59,12 @@ Untuk menambahkan code cell dapat dilakukan dengan cara mengklik tombol Code yan
 
 
 
-## 1.3 Data Exploration
+## Data Exploration
 
 Contoh data : 
 https://drive.google.com/file/d/18Htoqg91o6Ej95tVK1K0wWCPOClulf4K/view?usp=sharing 
 
-Import Data
+**1. Import Data**
 
  Ada banyak cara untuk mengimport data, salah satunya adalah menggunakan pandas, pandas merupakan salah satu library milik python yang biasa digunakan untuk data analytics. Import library pandas tersebut dengan cara sebagai berikut:
 
@@ -77,7 +74,7 @@ Import Data
 import pandas as pd
 ```
 
-**1. Cara memasukkan data dari GDrive**
+**2. Cara memasukkan data dari GDrive**
    
    Untuk memasukan data dari Gdrive dapat dilakukan dengan cara mengklik tombol folder > klik tombol folder Gdrive
 ![alt text](https://github.com/db-telkomsby/bigdataanalytic/blob/main/Data%20Analytics%20Essentials/images/Cara%20memasukkan%20data%20dari%20GDrive.png?raw=true)
@@ -86,7 +83,7 @@ kalian akan melihat folder Gdrive kalian  di dalam file explorer. Selanjutnya co
 	(df = pd.read_csv(‘path-file-Gdrive’, sep='separator yang digunakan pada file .csv’))
 ![alt text](https://github.com/db-telkomsby/bigdataanalytic/blob/main/Data%20Analytics%20Essentials/images/data-GDrive.png?raw=true)
 
-**2. Cara memasukkan data langsung ke dalam Google Colab**
+**3. Cara memasukkan data langsung ke dalam Google Colab**
    
    Untuk memasukan data langsung ke dalam google colab dapat dilakukan dengan cara mengklik tombol folder > klik tombol upload file. 
 ![alt text](https://github.com/db-telkomsby/bigdataanalytic/blob/main/Data%20Analytics%20Essentials/images/Cara%20memasukkan%20data%20langsung%20ke%20dalam%20Google%20Colab.png?raw=true)
@@ -96,7 +93,7 @@ Kalian akan melihat file kalian di dalam file explorer. Selanjutnya masukan file
 ![alt text](https://github.com/db-telkomsby/bigdataanalytic/blob/main/Data%20Analytics%20Essentials/images/data-fileExplorer.png?raw=true)
 
 
-**3. Cara membaca data**
+**4. Cara membaca data**
 
 a. Melihat data awal
 
@@ -136,7 +133,7 @@ d. Melihat informasi tipe data
 df.info()
 ```
  
-**4. Pemusatan data (Central Tendency Measurement)**
+**5. Pemusatan data (Central Tendency Measurement)**
 
 a. Melihat mean data
 
@@ -169,11 +166,11 @@ Untuk melihat mode data, kalian bisa menggunakan fungsi .mode() yang sudah dised
 df_num.mode()
 ```
 
-**5. Statistika deskriptif**
+**6. Statistika deskriptif**
 
  Statistik deskriptif merupakan bidang ilmu statistika yang mempelajari cara cara pengumpulan, penyusunan, dan penyajian data suatu penelitian. Statistik deskriptif adalah bagian dari ilmu statistik yang meringkas, menyajikan dan mendeskripsikan data dalam bentuk yang mudah dibaca sehingga memberikan informasi tersebut lebih lengkap. Statistik deskriptif hanya berhubungan dengan hal menguraikan atau memberikan keterangan-keterangan mengenai suatu data atau keadaan atau fenomena, dengan kata lain hanya melihat gambaran secara umum dari data yang didapatkan. 
  
-**6. Cara korelasi data**
+**7. Cara korelasi data**
  
   Untuk mengetahui seberapa dekat hubungan antar semua kolom dalam tabel data, kalian bisa pakai fungsi .corr() dari Pandas. Cara menggunakan seperti dibawah ini:
 
@@ -189,7 +186,7 @@ correlation_matrix = df.corr(method='kendall')
 correlation_matrix
 ```
 
-**4. Cara visualisasi data**
+**8. Cara visualisasi data**
 
 a. Scatterplot
 
@@ -201,7 +198,7 @@ Untuk visualisasi data menggunakan Scatterplot, kalian bisa menggunakan seperti 
 sns.scatterplot(x='Harga', y='Jumlah Terjual', data= df)
 ```
 
-## 1.4 Data Preparation
+## Data Preparation
 
 **1. Cara menghapus baris yang memiliki nilai hilang**
 
