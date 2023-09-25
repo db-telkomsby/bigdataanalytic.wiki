@@ -6,13 +6,10 @@
 - Mahasiswa dapat memahami dan menghasilkan Data Exploration dan Data Preparation
 
 ## Table of Contents
-1.1 [Dasar Teori](#dasar-teori)
-
-1.2 [Intro to Python & Colab](#intro-to-python--colab)
-
-1.3 [Data Exploration](#data-exploration)
-
-1.4 [Data Preparation](#data-preparation)
+1.1 Dasar Teori
+1.2 Intro to Python & Colab
+1.3 Data Exploration
+1.4 Data Preparation
 
 ## 1.1 Dasar Teori :
 Python merupakan salah satu bahasa pemrograman dengan kode yang jelas, lengkap, dan mudah untuk dipahami. Python menjadi bahasa pemrograman yang digunakan dalam pembuatan aplikasi berbasis kecerdasan buatan (artificial intelligence). Python dikembangkan pada 1991 oleh Guido van Rossum (programmer Belanda) di CWI, Amsterdam. Nama python berasal dari nama acara televisi kesayangan Guido yaitu Monty Python's Flying Circus.
