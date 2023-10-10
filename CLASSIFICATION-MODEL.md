@@ -1,7 +1,6 @@
-# Modul 3
-# Klasifikasi (Decision Tree)
+# Modul 3 Klasifikasi (Decision Tree)
 
-# Tujuan : 
+## Tujuan : 
 
 1. Mahasiswa dapat menyimpulkan konsep Klasifikasi
 2. Mahasiswa dapat menyimpulkan konsep Decision Tree
